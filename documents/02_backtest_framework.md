@@ -6,7 +6,7 @@ no order book, no latency, no queue position. Each simplification is listed with
 
 ## 1. Data and time alignment
 
-All raw data is read in place from `<data-dir>\` (read-only). Derived panels go to
+All raw data is read in place from `<data-dir>/` (read-only). Derived panels go to
 `deltaNeutral/data/cache/` (git-ignored) and are rebuilt by a script.
 
 | series | source | value used at hour `t` |

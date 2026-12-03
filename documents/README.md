@@ -35,7 +35,7 @@ history with one reusable engine and one cost model.
   strikes this is about the full quoted spread, so it is not an optimistic assumption (see 04_data_notes.md).
 - **Futures and the perpetual fill at the reference price plus 4 bps** of notional.
 - Expiry settlement, funding and holding positions cost nothing.
-- Data: the hourly snapshots in `<data-dir>\` (read-only, read in place). The common window
+- Data: the hourly snapshots in `<data-dir>/` (read-only, read in place). The common window
   for options plus futures is 2019-11-25 → 2026-10-25.
 
 ## Plan

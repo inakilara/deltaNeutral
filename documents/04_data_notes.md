@@ -1,6 +1,6 @@
 # 04: Data notes (checked 2026-11-19)
 
-All data is in `<data-dir>\` and is read-only: read in place, never modified, no files written
+All data is in `<data-dir>/` and is read-only: read in place, never modified, no files written
 there. Each folder has its own README.
 
 ## Option chain: `option-chain/option_chain_hourly.parquet`

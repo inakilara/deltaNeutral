@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
-SHARED = r"<data-dir>"
+SHARED = os.environ.get("SHARED_DATA", "<path-to-data>")
 CHAIN = os.path.join(SHARED, "option-chain", "option_chain_hourly.parquet")
 FUT_DIR = os.path.join(SHARED, "deribit-futures")
 H = pd.Timedelta(hours=1)
